@@ -1,6 +1,6 @@
 # プライバシーポリシー / Privacy Policy
 
-最終更新日 / Last Updated: 2026-12-13  
+最終更新日 / Last Updated: 2026-12-26  
 開発者 / Developer: uchumik  
 連絡先 / Contact: uchumik.cm@gmail.com  
 対象ソフトウェア / Covered Software:
@@ -25,6 +25,10 @@
 ### 3. 販売プラットフォームによる決済情報
 BOOTH、Microsoft Store、Lemon Squeezy、Gumroad 等の外部販売プラットフォームを通じてご購入いただく場合、決済・領収書発行等に伴う個人情報は各プラットフォーム事業者のプライバシーポリシーに従って管理されます。開発者がクレジットカード番号等の決済情報を直接取得・保持することはありません。
 
+### 3-2. 販売ページのアクセス解析
+開発者は、販売ページ（BOOTH）の閲覧状況を把握して改善するため、Google LLC の「Google アナリティクス」を使用しています。これは販売ページ上でのみ動作し、閲覧されたページ、おおよその地域、使用された端末やブラウザ、どのリンクから来たかといった情報が、Cookie 等を通じて匿名の統計として収集されます。この情報には、氏名やメールアドレスなどの個人を直接特定する情報は含まれません。収集されたデータの扱いは、Google のプライバシーポリシー（https://policies.google.com/privacy）に従います。Cookie は、ブラウザの設定で無効にできます。
+**対象ソフトウェア本体は、これまでどおり、ネットワーク通信を行いません。** この節は、ソフトウェア本体ではなく、販売ページの閲覧にのみ関係します。
+
 ### 4. サポート時のお問い合わせ情報
 不具合報告やサポートのご連絡をいただいた場合、ご提供いただいたメールアドレスおよびお問い合わせ内容は、サポート対応および品質改善の目的のみに使用し、法令に基づく場合を除き第三者へ提供しません。
 
@@ -47,6 +51,10 @@ The Developer respects your privacy. The covered software does not collect, trac
 
 ### 3. Store & Payment Processors
 When you purchase the software through third-party storefronts (such as BOOTH, Microsoft Store, Lemon Squeezy, or Gumroad), payment processing and billing data are handled under each platform's own privacy policy. The Developer never receives or stores your credit card details.
+
+### 3-2. Store page analytics
+To understand how the store pages are viewed and to improve them, the Developer uses Google Analytics (Google LLC) on the store page (BOOTH). It runs only on the store page. Information such as the pages viewed, approximate region, device and browser type, and the referring link may be collected as anonymous statistics through cookies and similar technologies. It does not include directly identifying information such as your name or email address. Google handles this data under its Privacy Policy (https://policies.google.com/privacy). You can disable cookies in your browser settings.
+**The covered software itself still performs no network communication.** This section concerns only the viewing of the store page, not the software.
 
 ### 4. Support Communications
 If you contact the Developer for technical support, your email address and inquiry details are used solely to respond to your request and improve the software, and will not be shared with third parties except as required by law.
